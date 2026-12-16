@@ -1,7 +1,7 @@
-Junior DevOps -- Highly Available Three-Tier Application on Kubernetes
+[Junior DevOps -- Highly Available Three-Tier Application on Kubernetes
 A containerized Todo application deployed on Kubernetes. It uses an HTML/CSS/JavaScript frontend served by Nginx, a Python Flask REST API, and PostgreSQL managed by CloudNativePG (CNPG). The repository also contains Helm deployment templates, a GitHub Actions CI/CD workflow, HPA configuration, Prometheus/Grafana values, and a k6 load test.
 
-Environment limitation: The project has been developed on a local Minikube cluster. The three PostgreSQL instances currently run on the same Minikube node. Database replication is configured, but this does not provide node-level high availability.
+Environment limitation: The project has been developed on a local Minikube cluster. The three PostgreSQL instances currently run on the same Minikube node. Database replication is configured, but this does not provide node-level high availability.](https://github.com/tejagandham18/junior-devops-ha-app#junior-devops----highly-available-three-tier-application-on-kubernetes)
 
 Contents
 Overview
