@@ -31,6 +31,7 @@ Additional project capabilities include Docker containerization, Helm-based depl
 Architecture
 Application request flow
 Junior DevOps Application Architecture
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/7c0da6c0-cd70-480c-9d2f-c6d999329b27" />
 
                   USER / BROWSER
                         |
