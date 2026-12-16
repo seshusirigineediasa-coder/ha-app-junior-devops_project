@@ -378,8 +378,8 @@ docker build -f frontend/Dockerfile -t junior-devops-frontend:local .
 The CI workflow publishes images to:
 
 ``` text
-registry.gitlab.com/tejagandham18/junior-devops-ha-app/backend
-registry.gitlab.com/tejagandham18/junior-devops-ha-app/frontend
+registry.gitlab.com/seshusirigineediasa-coder/ha-app-junior-devops_project/backend
+registry.gitlab.com/seshusirigineediasa-coder/ha-app-junior-devops_project/frontend
 ```
 
 Images are tagged with the first seven characters of the Git commit SHA.
@@ -389,7 +389,7 @@ Images are tagged with the first seven characters of the Git commit SHA.
 The application Helm chart is located at:
 
 ``` text
-helm/junior-devops-ha-app
+helm/ha-app-junior-devops_project
 ```
 
 ### Frontend configuration
